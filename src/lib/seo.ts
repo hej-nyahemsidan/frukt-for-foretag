@@ -124,9 +124,24 @@ export const STATIC_SEO: Record<string, PageSeo> = {
   "/kundportal": { title: "Kundportal – logga in | Vitaminkorgen", description: "Logga in på Vitaminkorgens kundportal.", noindex: true },
   "/reset-password": { title: "Aktivera ditt konto | Vitaminkorgen", description: "Aktivera ditt konto i Vitaminkorgens kundportal.", noindex: true },
   "/avregistrera": { title: "Avregistrera utskick | Vitaminkorgen", description: "Avregistrera dig från Vitaminkorgens e-postutskick.", noindex: true },
-  "/dashboard": { title: "Mina sidor | Vitaminkorgen", description: "Kundportal.", noindex: true },
-  "/mina-sidor": { title: "Mina sidor | Vitaminkorgen", description: "Kundportal.", noindex: true },
-  "/mina-sidor/ordrar": { title: "Mina ordrar | Vitaminkorgen", description: "Kundportal.", noindex: true },
+  "/dashboard": {
+    title: "Mina sidor – beställ fruktkorg | Vitaminkorgen",
+    description:
+      "Inloggad översikt där du väljer fruktkorg, leveransdagar och antal personer innan du skickar beställningen.",
+    noindex: true,
+  },
+  "/mina-sidor": {
+    title: "Mina sidor – kundöversikt | Vitaminkorgen",
+    description:
+      "Kundsidorna hos Vitaminkorgen: håll koll på din varukorg, byt lösenord och öppna din orderhistorik.",
+    noindex: true,
+  },
+  "/mina-sidor/ordrar": {
+    title: "Mina ordrar | Vitaminkorgen",
+    description:
+      "Dina tidigare ordrar och leveranser hos Vitaminkorgen, samlade på ett ställe.",
+    noindex: true,
+  },
 };
 
 export function pageHead(path: string, seo: PageSeo) {
